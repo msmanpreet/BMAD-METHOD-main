@@ -1,0 +1,9 @@
+# {{name}}
+
+{{description}}
+
+## Instructions
+
+Read the entire workflow file at: {project-root}/_macquarieai/{{workflow_path}}
+
+Follow all instructions in the workflow file exactly as written.

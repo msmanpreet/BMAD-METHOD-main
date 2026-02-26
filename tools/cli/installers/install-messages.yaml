@@ -1,0 +1,39 @@
+# macquarieai Installer Messages
+# These messages are displayed during installation
+# Edit this file to change what users see during the install process
+
+# Display at the START of installation (after logo, before prompts)
+startMessage: |
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  🎉 V6 IS HERE! Welcome to macquarieai Method V6 - Official Stable Release!
+
+  The macquarieai Method is now a Platform powered by the macquarieai Method Core and Module Ecosystem!
+    - Select and install modules during setup - customize your experience
+    - New macquarieai Method for Agile AI-Driven Development (the evolution of V4)
+    - Exciting new modules available during installation, with community modules coming soon
+    - Documentation: docs.macquarieai-method.com
+
+  🌟 macquarieai is 100% free and open source.
+    - No gated Discord. No paywalls. No gated content.
+    - We believe in empowering everyone, not just those who can pay.
+    - Knowledge should be shared, not sold.
+
+  🎤 SPEAKING & MEDIA:
+    - Available for conferences, podcasts, and media appearances
+    - Topics: AI-Native Transformation, Spec and Context Engineering, macquarieai Method
+    - For speaking inquiries or interviews, reach out to macquarieai on Discord!
+
+  ⭐ HELP US GROW:
+    - Star us on GitHub: https://github.com/bmad-code-org/bmad-METHOD/
+    - Subscribe on YouTube: https://www.youtube.com/@macquarieaiCode
+    - Free Community and Support: https://discord.gg/gk8jAdXWmj
+    - Donate: https://buymeacoffee.com/macquarieai
+    - Corporate Sponsorship available
+
+  Latest updates: https://github.com/bmad-code-org/bmad-METHOD/blob/main/CHANGELOG.md
+
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# No end message - install summary and next steps are rendered by the installer
+endMessage: ""

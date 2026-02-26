@@ -1,0 +1,175 @@
+# Query: https://github.com/macqaurieai-code-org/
+# ContextLines: 1
+
+46 results - 15 files
+
+CHANGELOG.md:
+  1444  
+  1445: ## [v4.43.0](https://github.com/bmad-code-org/bmad-METHOD/releases/tag/v4.43.0)
+  1446  
+
+  1498  
+  1499: [View v4.43.1 tag](https://github.com/bmad-code-org/bmad-METHOD/tree/v4.43.1)
+  1500  
+  1501: ## [v4.30.0](https://github.com/bmad-code-org/bmad-METHOD/releases/tag/v4.30.0)
+  1502  
+
+  1539  
+  1540: [View v4.30.4 tag](https://github.com/bmad-code-org/bmad-METHOD/tree/v4.30.4)
+  1541  
+  1542: ## [v4.20.0](https://github.com/bmad-code-org/bmad-METHOD/releases/tag/v4.20.0)
+  1543  
+
+  1581  
+  1582: [View v4.20.0 tag](https://github.com/bmad-code-org/bmad-METHOD/tree/v4.20.0)
+  1583  
+  1584: ## [v4.10.0](https://github.com/bmad-code-org/bmad-METHOD/releases/tag/v4.10.0)
+  1585  
+
+  1617  
+  1618: [View v4.10.3 tag](https://github.com/bmad-code-org/bmad-METHOD/tree/v4.10.3)
+  1619  
+  1620: ## [v4.0.0](https://github.com/bmad-code-org/bmad-METHOD/releases/tag/v4.0.0)
+  1621  
+
+  1655  
+  1656: [View v4.2.0 tag](https://github.com/bmad-code-org/bmad-METHOD/tree/v4.2.0)
+  1657  
+  1658: ## [v3.0.0](https://github.com/bmad-code-org/bmad-METHOD/releases/tag/v3.0.0)
+  1659  
+
+  1684  
+  1685: [View V3 Branch](https://github.com/bmad-code-org/bmad-METHOD/tree/V3)
+  1686  
+  1687: ## [v2.0.0](https://github.com/bmad-code-org/bmad-METHOD/releases/tag/v2.0.0)
+  1688  
+
+  1713  
+  1714: [View V2 Branch](https://github.com/bmad-code-org/bmad-METHOD/tree/V2)
+  1715  
+  1716: ## [v1.0.0](https://github.com/bmad-code-org/bmad-METHOD/releases/tag/v1.0.0)
+  1717  
+
+  1736  
+  1737: [View V1 Branch](https://github.com/bmad-code-org/bmad-METHOD/tree/V1)
+  1738  
+
+  1744  
+  1745: For detailed release notes, see the [GitHub releases page](https://github.com/bmad-code-org/bmad-METHOD/releases).
+
+README.md:
+   66  | ----------------------------------------------------------------------------------------------------------------- | ------------------------------------------------- |
+   67: | **[bmad Method (BMM)](https://github.com/bmad-code-org/bmad-METHOD)**                                             | Core framework with 34+ workflows                 |
+   68: | **[bmad Builder (BMB)](https://github.com/bmad-code-org/bmad-builder)**                                           | Create custom bmad agents and workflows           |
+   69: | **[Test Architect (TEA)](https://github.com/bmad-code-org/tea)**                                                  | Risk-based test strategy and automation           |
+   70: | **[Game Dev Studio (BMGD)](https://github.com/bmad-code-org/bmad-module-game-dev-studio)**                        | Game development workflows (Unity, Unreal, Godot) |
+   71: | **[Creative Intelligence Suite (CIS)](https://github.com/bmad-code-org/bmad-module-creative-intelligence-suite)** | Innovation, brainstorming, design thinking        |
+   72  
+
+  110  
+  111: [![Contributors](https://contrib.rocks/image?repo=bmad-code-org/bmad-METHOD)](https://github.com/bmad-code-org/bmad-METHOD/graphs/contributors)
+  112  
+
+SECURITY.md:
+  23  
+  24: 1. **GitHub Security Advisories** (Preferred): Use [GitHub's private vulnerability reporting](https://github.com/bmad-code-org/bmad-METHOD/security/advisories/new) to submit a confidential report.
+  25  
+
+TRADEMARK.md:
+  23  - Refer to bmad to accurately describe compatibility or integration (e.g., "Compatible with bmad Method v6")
+  24: - Link to <https://github.com/bmad-code-org/bmad-METHOD>
+  25  - Fork the software and distribute your own version under a different name
+
+docs\index.md:
+  54  - **[Discord](https://discord.gg/gk8jAdXWmj)** — Chat with other bmad users, ask questions, share ideas
+  55: - **[GitHub](https://github.com/bmad-code-org/bmad-METHOD)** — Source code, issues, and contributions
+  56  - **[YouTube](https://www.youtube.com/@bmadCode)** — Video tutorials and walkthroughs
+
+docs\roadmap.mdx:
+  125        This is only a partial list of what's planned. The bmad Open Source team welcomes contributors!{" "}<br />
+  126:       <a href="https://github.com/bmad-code-org/bmad-METHOD" style="color: var(--color-in-progress);">Join us on GitHub</a> to help shape the future of AI-driven development.
+  127      </p>
+
+docs\explanation\established-projects-faq.md:
+  49  
+  50: **Have a question not answered here?** Please [open an issue](https://github.com/bmad-code-org/bmad-METHOD/issues) or ask in [Discord](https://discord.gg/gk8jAdXWmj) so we can add it!
+
+docs\how-to\get-answers-about-bmad.md:
+   67  - **bmad installed:** Point at the `_bmad` folder and ask directly
+   68: - **Want deeper context:** Clone the [full repo](https://github.com/bmad-code-org/bmad-METHOD)
+   69  
+
+  108  
+  109: **GitHub Issues:** [github.com/bmad-code-org/bmad-METHOD/issues](https://github.com/bmad-code-org/bmad-METHOD/issues) (for clear bugs)
+  110  
+
+docs\how-to\non-interactive-installation.md:
+   63  
+   64: Run `npx bmad-method install` interactively once to see the full current list of supported tools, or check the [platform codes configuration](https://github.com/bmad-code-org/bmad-METHOD/blob/main/tools/cli/installers/lib/ide/platform-codes.yaml).
+   65  
+
+  169  :::note[Still stuck?]
+  170: Run with `--debug` for detailed output, try interactive mode to isolate the issue, or report at <https://github.com/bmad-code-org/bmad-METHOD/issues>.
+  171  :::
+
+docs\reference\modules.md:
+  19  - **npm:** [`bmad-builder`](https://www.npmjs.com/package/bmad-builder)
+  20: - **GitHub:** [bmad-code-org/bmad-builder](https://github.com/bmad-code-org/bmad-builder)
+  21  
+
+  34  - **npm:** [`bmad-creative-intelligence-suite`](https://www.npmjs.com/package/bmad-creative-intelligence-suite)
+  35: - **GitHub:** [bmad-code-org/bmad-module-creative-intelligence-suite](https://github.com/bmad-code-org/bmad-module-creative-intelligence-suite)
+  36  
+
+  49  - **npm:** [`bmad-game-dev-studio`](https://www.npmjs.com/package/bmad-game-dev-studio)
+  50: - **GitHub:** [bmad-code-org/bmad-module-game-dev-studio](https://github.com/bmad-code-org/bmad-module-game-dev-studio)
+  51  
+
+  64  - **npm:** [`bmad-method-test-architecture-enterprise`](https://www.npmjs.com/package/bmad-method-test-architecture-enterprise)
+  65: - **GitHub:** [bmad-code-org/bmad-method-test-architecture-enterprise](https://github.com/bmad-code-org/bmad-method-test-architecture-enterprise)
+  66  
+
+tools\build-docs.mjs:
+  24  
+  25: const REPO_URL = 'https://github.com/bmad-code-org/bmad-METHOD';
+  26  
+
+tools\cli\external-official-modules.yaml:
+   5    bmad-builder:
+   6:     url: https://github.com/bmad-code-org/bmad-builder
+   7      module-definition: src/module.yaml
+
+  15    bmad-creative-intelligence-suite:
+  16:     url: https://github.com/bmad-code-org/bmad-module-creative-intelligence-suite
+  17      module-definition: src/module.yaml
+
+  25    bmad-game-dev-studio:
+  26:     url: https://github.com/bmad-code-org/bmad-module-game-dev-studio.git
+  27      module-definition: src/module.yaml
+
+  35    bmad-method-test-architecture-enterprise:
+  36:     url: https://github.com/bmad-code-org/bmad-method-test-architecture-enterprise
+  37      module-definition: src/module.yaml
+
+  45    # whiteport-design-system:
+  46:   #   url: https://github.com/bmad-code-org/bmad-method-wds-expansion
+  47    #   module-definition: src/module.yaml
+
+tools\cli\installers\install-messages.yaml:
+  27    ⭐ HELP US GROW:
+  28:     - Star us on GitHub: https://github.com/bmad-code-org/bmad-METHOD/
+  29      - Subscribe on YouTube: https://www.youtube.com/@bmadCode
+
+  33  
+  34:   Latest updates: https://github.com/bmad-code-org/bmad-METHOD/blob/main/CHANGELOG.md
+  35  
+
+tools\cli\installers\lib\core\installer.js:
+  1382        `    Join our Discord: ${color.dim('https://discord.gg/gk8jAdXWmj')}`,
+  1383:       `    Star us on GitHub: ${color.dim('https://github.com/bmad-code-org/bmad-METHOD/')}`,
+  1384        `    Subscribe on YouTube: ${color.dim('https://www.youtube.com/@bmadCode')}`,
+
+website\astro.config.mjs:
+  54          { icon: 'discord', label: 'Discord', href: 'https://discord.gg/gk8jAdXWmj' },
+  55:         { icon: 'github', label: 'GitHub', href: 'https://github.com/bmad-code-org/bmad-METHOD' },
+  56          { icon: 'youtube', label: 'YouTube', href: 'https://www.youtube.com/@bmadCode' },
